@@ -3,6 +3,7 @@ const navLinks = [
   { label: 'Home', href: '#home' },
   { label: 'Projects', href: '#projects' },
   { label: 'Skills', href: '#skills' },
+  { label: 'Education', href: '#education' },
   { label: 'About', href: '#about' },
   { label: 'Contact', href: '#contact' }
 ]
@@ -53,6 +54,17 @@ const skillGroups = [
   {
     title: 'DevOps',
     items: ['Git', 'PowerShell', 'Terraform', 'Docker', 'Bash']
+  }
+]
+
+const educationGroups = [
+  {
+    title: 'BEng. (Hons) - Software Engineering / BSc. Applied Mathematics',
+    items: ['2026-2030']
+  },
+  {
+    title: 'Diploma of IT - Cloud Engineering',
+    items: ['2022-2023']
   }
 ]
 
@@ -158,6 +170,26 @@ function scrollToSection(id) {
         <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <article
             v-for="group in skillGroups"
+            :key="group.title"
+            class="rounded-2xl border border-white/10 bg-[#121936cc] p-5 shadow-[0_10px_30px_rgba(0,0,0,0.2)]"
+          >
+            <h3 class="text-lg font-semibold">{{ group.title }}</h3>
+            <ul class="mt-3 list-disc pl-5 text-slate-300">
+              <li v-for="item in group.items" :key="`${group.title}-${item}`">{{ item }}</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="education" class="mx-auto w-full max-w-6xl px-5 pt-16 md:px-8 md:pt-20">
+        <div>
+          <h2 class="text-3xl font-semibold md:text-4xl">Education</h2>
+          <p class="mt-2 text-slate-300">My educational history:</p>
+        </div>
+
+        <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <article
+            v-for="group in educationGroups"
             :key="group.title"
             class="rounded-2xl border border-white/10 bg-[#121936cc] p-5 shadow-[0_10px_30px_rgba(0,0,0,0.2)]"
           >
