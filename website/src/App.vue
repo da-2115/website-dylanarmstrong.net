@@ -90,10 +90,10 @@ function scrollToSection(id) {
     <main>
       <section id="home" class="mx-auto w-full max-w-6xl px-5 pb-16 pt-24 text-center md:px-8 md:pb-20 md:pt-28">
         <h1 class="mx-auto max-w-4xl text-4xl font-semibold leading-tight md:text-6xl">
-          Software Engineer
+          Machine Learning/Deep Learning and Software Researcher
         </h1>
         <p class="mx-auto mt-4 max-w-2xl text-base text-slate-300 md:text-lg">
-          Creating beautiful, functional web experiences with modern technologies
+          Creating solutions and performing extensive research to solve real world problems.
         </p>
         <div class="mt-8 flex flex-wrap justify-center gap-3">
           <button
