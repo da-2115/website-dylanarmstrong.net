@@ -80,6 +80,10 @@ const socialLinks = [
   { label: '✉', href: 'mailto:dylan.armstrong2@protonmail.com' }
 ]
 
+function goToLink(url) {
+  window.location.href = url
+}
+
 function scrollToSection(id) {
   const section = document.querySelector(id)
   if (section) {
@@ -108,6 +112,13 @@ function scrollToSection(id) {
           Creating solutions and performing extensive research to solve real world problems.
         </p>
         <div class="mt-8 flex flex-wrap justify-center gap-3">
+          <button
+            type="button"
+            class="rounded-full bg-gradient-to-r from-red-400 to-orange-300 px-5 py-3 font-semibold text-white transition hover:-translate-y-0.5"
+            @click="goToLink('https://drive.google.com/file/d/1KRzilyVmuY3x2c82APTTtqBY54ecATt7/view?usp=sharing')"
+          >
+            Download the T# report (Google Drive)
+          </button>
           <button
             type="button"
             class="rounded-full bg-gradient-to-r from-sky-400 to-emerald-300 px-5 py-3 font-semibold text-white transition hover:-translate-y-0.5"
