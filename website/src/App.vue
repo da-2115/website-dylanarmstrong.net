@@ -28,6 +28,13 @@ const projects = [
     description:
       'The official website for T# documentation and syntax guidance with examples.',
     tags: ['Vue.js', 'Node.js', 'TailwindCSS']
+  },
+  {
+    title: 'Rise - Machine Learning Framework for T#',
+    link: 'https://github.com/da-2115/rise',
+    description:
+      'The machine learning and deep learning framework for T# - written in T# itself.',
+    tags: ['T#', 'Machine Learning', 'Deep Learning']
   }
 ]
 
@@ -65,6 +72,10 @@ const educationGroups = [
   {
     title: 'Diploma of IT - Cloud Engineering',
     items: ['2022-2023']
+  },
+  {
+    title: 'Certificate IV in Cyber Security',
+    items: ['2022']
   }
 ]
 
